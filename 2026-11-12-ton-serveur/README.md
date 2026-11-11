@@ -1,4 +1,4 @@
-# Ferme ton ordinateur, Claude continue : installe ton premier serveur
+# Ton VPS avec Claude Code
 
 **École Noésia · live du jeudi 12 novembre 2026 · Brice Gachadoat**
 
@@ -8,9 +8,10 @@ fichier, lis-le, et copie ce dont tu as besoin.
 ## Dans ce dossier
 
 - **L'exercice** : juste en dessous.
-- **Le cadeau** : la bibliothèque de phrases à donner à Claude pour installer et sécuriser ton
-  serveur (sécurisation, Docker, Caddy et le HTTPS, code-server sur ton domaine, n8n, Coolify,
-  sauvegardes, entretien du mois). Il arrive ici au plus tard le jour du live.
+- **Le cadeau** : [la bibliothèque de phrases](prompts.md) à donner à Claude pour installer,
+  sécuriser et entretenir ton serveur (sécurisation, Docker, Caddy et le HTTPS, code-server sur ton
+  domaine, n8n, Coolify, sauvegardes, entretien du mois). Testée de bout en bout le 11 novembre
+  2026, sauf Coolify.
 - **Le support de la présentation** : il arrive ici après le live.
 
 ## L'exercice (facultatif)
