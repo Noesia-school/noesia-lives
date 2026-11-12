@@ -12,7 +12,7 @@ fichier, lis-le, et copie ce dont tu as besoin.
   sécuriser et entretenir ton serveur (sécurisation, Docker, Caddy et le HTTPS, code-server sur ton
   domaine, n8n, Coolify, sauvegardes, entretien du mois). Testée de bout en bout le 11 novembre
   2026, sauf Coolify.
-- **Le support de la présentation** : il arrive ici après le live.
+- **Le support de la présentation** : [les 32 diapositives en PDF](support.pdf).
 
 ## L'exercice (facultatif)
 
