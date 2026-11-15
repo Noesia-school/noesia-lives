@@ -14,5 +14,6 @@ Tu peux aussi donner le lien de la page à Claude et lui demander de la lire.
 | 29 octobre 2026 | Les sous-agents dans Claude Code | [2026-10-29-sous-agents](2026-10-29-sous-agents/) |
 | 12 novembre 2026 | Ton VPS avec Claude Code | [2026-11-12-ton-serveur](2026-11-12-ton-serveur/) |
 | 26 novembre 2026 | Claude Design | [2026-11-26-claude-design](2026-11-26-claude-design/) |
+| 10 décembre 2026 | Débuter avec Claude Code en 2027 | [2026-12-10-debuter-claude-code](2026-12-10-debuter-claude-code/) |
 
 Une question ? Viens à la Permanence Technique, le lendemain de chaque live.
