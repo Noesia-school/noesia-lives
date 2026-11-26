@@ -8,10 +8,13 @@ fichier, lis-le, et copie ce dont tu as besoin.
 ## Dans ce dossier
 
 - **L'exercice** : juste en dessous.
-- **Le cadeau** : la liste des fichiers à réunir pour un bon design system, les phrases du live,
-  et la marche à suivre pour récupérer tes projets de l'ancien site claude.ai/design avant sa
-  fermeture le 14 décembre. Il arrive ici au plus tard le jour du live.
-- **Le support de la présentation** : il arrive ici après le live.
+- **Le cadeau** : [prompts.md](prompts.md). La liste des fichiers à réunir pour un bon design
+  system, toutes les phrases du live dans l'ordre (Bonne Mie, une sandwicherie partie de zéro),
+  le passage à Claude Code, et la marche à suivre pour récupérer tes projets de l'ancien site
+  claude.ai/design avant sa fermeture le 14 décembre.
+- **Le premier essai** : [prompts-maison-lumen.md](prompts-maison-lumen.md). Les prompts de
+  Maison Lumen, la torréfaction, et ce qu'ils nous ont appris.
+- **Le support de la présentation** : [support.pdf](support.pdf).
 
 ## L'exercice
 
