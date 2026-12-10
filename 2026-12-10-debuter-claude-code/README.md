@@ -8,8 +8,8 @@ fichier, lis-le, et copie ce dont tu as besoin.
 ## Dans ce dossier
 
 - **L'exercice** : juste en dessous.
-- **Le cadeau** : un modèle de CLAUDE.md à remplir pour ton activité, et les phrases du live.
-  Il arrive ici au plus tard le jour du live.
+- **Le cadeau** : [les phrases du live et un modèle de CLAUDE.md](prompts.md) à remplir pour
+  ton activité.
 - **Le support de la présentation** : il arrive ici après le live.
 
 ## L'exercice
@@ -19,8 +19,8 @@ d'au moins cinq lignes sur toi : qui tu es, ton offre, tes clients, ton ton. Pui
 une page de présentation de ton offre, avec ton nom, trois services et un moyen de te
 contacter, et ouvre-la dans ton navigateur. Compte 45 minutes.
 
-Apporte à la Permanence Technique du vendredi 11 décembre, de 12h30 à 13h30, ton CLAUDE.md et
-une capture de ta page.
+Apporte ton CLAUDE.md et une capture de ta page à l'une des deux Permanences Techniques :
+vendredi 11 ou lundi 14 décembre, de 12h30 à 13h30.
 
 Ce qu'on regarde à la permanence : ton CLAUDE.md a au moins cinq lignes qui parlent de toi, la
 page s'ouvre dans ton navigateur, et elle présente ton activité (ton nom, trois services, un
@@ -48,4 +48,5 @@ dans son onglet Code, sans terminal. Accessibilité 1/5 : on part de zéro.
 Le kit Claude Code de l'école, pour cadrer et livrer un vrai projet client :
 https://github.com/BriGadja/noesia-claude-code-kit
 
-Une question ? Viens à la Permanence Technique du vendredi 11 décembre, de 12h30 à 13h30.
+Une question ? Viens à la Permanence Technique du vendredi 11 ou du lundi 14 décembre, de 12h30
+à 13h30.
