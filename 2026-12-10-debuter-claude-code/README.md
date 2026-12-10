@@ -10,7 +10,8 @@ fichier, lis-le, et copie ce dont tu as besoin.
 - **L'exercice** : juste en dessous.
 - **Le cadeau** : [les phrases du live et un modèle de CLAUDE.md](prompts.md) à remplir pour
   ton activité.
-- **Le support de la présentation** : il arrive ici après le live.
+- **Le support de la présentation** (14 diapositives) : [en PDF](support.pdf) pour le
+  relire, [en PowerPoint](support.pptx) pour le modifier.
 
 ## L'exercice
 
