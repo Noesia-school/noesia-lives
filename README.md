@@ -15,5 +15,7 @@ Tu peux aussi donner le lien de la page à Claude et lui demander de la lire.
 | 12 novembre 2026 | Ton VPS avec Claude Code | [2026-11-12-ton-serveur](2026-11-12-ton-serveur/) |
 | 26 novembre 2026 | Claude Design | [2026-11-26-claude-design](2026-11-26-claude-design/) |
 | 10 décembre 2026 | Débuter avec Claude Code en 2027 | [2026-12-10-debuter-claude-code](2026-12-10-debuter-claude-code/) |
+| 7 janvier 2027 | Créer son application de bureau avec Claude | [2027-01-07-application-de-bureau](2027-01-07-application-de-bureau/) |
+| 21 janvier 2027 | Des consignes courtes pour Claude Code | [2027-01-21-consignes-claude-code](2027-01-21-consignes-claude-code/) |
 
 Une question ? Viens à la Permanence Technique, le lendemain de chaque live.
